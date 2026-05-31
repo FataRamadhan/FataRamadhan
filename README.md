@@ -70,3 +70,6 @@ Saya menggunakan berbagai teknologi untuk membangun aplikasi yang handal dan ska
 <p align="center">
   <img src="https://visitcount.itsvg.in/api?id=FataRamadhan&icon=5&color=2" alt="Visitors" />
 </p>
+
+## 🎮 Mini Game
+[![Snake Game](https://img.shields.io/badge/🐍_Snake_Game-Play_Now!-4ade80?style=for-the-badge)](https://fataramadhan.github.io/snake-game/)
