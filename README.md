@@ -71,7 +71,14 @@ Saya menggunakan berbagai teknologi untuk membangun aplikasi yang handal dan ska
   <img src="https://visitcount.itsvg.in/api?id=FataRamadhan&icon=5&color=2" alt="Visitors" />
 </p>
 
-## 🎮 Mini Game
-[![Snake Game](https://img.shields.io/badge/🐍_Snake_Game-Play_Now!-4ade80?style=for-the-badge)](https://fataramadhan.github.io/snake-game/)
+## 🎮 Mini Game & Apps
 
-[📝 To-Do List |(https://fataramadhan.github.io/snake-game/todo.html)
+<p align="center">
+  <a href="https://fataramadhan.github.io/snake-game/">
+    <img src="https://img.shields.io/badge/🐍_Snake_Game-Play_Now!-4ade80?style=for-the-badge" alt="Snake Game" />
+  </a>
+  <a href="https://fataramadhan.github.io/ddp_semester_1/todo.html">
+    <img src="https://img.shields.io/badge/📝_To--Do_List-Open_App!-6366f1?style=for-the-badge" alt="To-Do List" />
+  </a>
+</p>
+
